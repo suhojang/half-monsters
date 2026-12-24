@@ -64,6 +64,14 @@ kbd { display: inline-block; min-width: 2em; margin-right: 4px; padding: 4px 7px
 .crossing img { width: 100%; height: auto; border: 5px solid var(--ink); border-radius: 6px; }
 .fields ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 24px; margin-top: 30px; padding-top: 22px; border-top: 5px dashed var(--ink); }
 .fields h3 { margin: 0 0 4px; }
+/* 네 사람이 한 땅에 나란히 선다. 자리마다 색과 모양이 다르다. */
+.friends { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 28px clamp(28px, 5vw, 80px); padding-bottom: 0; color: var(--ink); background: linear-gradient(#0000 calc(100% - 46px), var(--earth) 0) var(--sky); }
+.friends > div { padding-bottom: clamp(56px, 8vw, 110px); }
+.friends p { margin-top: 12px; }
+.friends a { color: inherit; }
+.friends ul { display: grid; grid-template-columns: repeat(4, 1fr); padding: 0 4% 22px; }
+.friends li img { display: block; width: 100%; max-width: 170px; margin: 0 auto; }
+.photo { margin-top: 18px; }
 .arrivals { background: var(--bone); }
 .arrivals h2 + p { max-width: 34em; margin-top: 12px; }
 .arrivals ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px 24px; margin-top: 34px; }
@@ -96,7 +104,9 @@ kbd { display: inline-block; min-width: 2em; margin-right: 4px; padding: 4px 7px
   .match li { padding-right: 0; }
   .match b { margin-right: 0; border-right: 0; }
   .match img { height: auto; aspect-ratio: 16 / 9; }
-  .crossing, .fields ul { grid-template-columns: 1fr; }
+  .crossing, .fields ul, .friends { grid-template-columns: minmax(0, 1fr); }
+  .friends { row-gap: 0; }
+  .friends > div { padding-bottom: 28px; }
   .arrivals ul { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
   .codex { grid-template-columns: minmax(0, 1fr); padding-inline: 0; }
   .page { border-inline: 0; padding-inline: 4px; }
