@@ -54,4 +54,14 @@
     grid.append(cell);
   }));
   meet(0, 0, true);
+
+  // 옆으로 밀 것이 있는 폭에서만 말해 주고, 끝에 닿기 전까지 오른쪽을 흐려 이어진다는 것을 보인다.
+  const swipe = book.querySelector(".swipe");
+  function look() {
+    const hidden = grid.scrollWidth - grid.clientWidth;
+    swipe.hidden = hidden < 8;
+    grid.classList.toggle("more", hidden - grid.scrollLeft >= 8);
+  }
+  grid.addEventListener("scroll", look, { passive: true });
+  new ResizeObserver(look).observe(grid);
 })();

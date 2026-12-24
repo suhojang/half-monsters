@@ -94,6 +94,7 @@ kbd { display: inline-block; min-width: 2em; margin-right: 4px; padding: 4px 7px
   .codex { grid-template-columns: minmax(0, 1fr); padding-inline: 0; }
   .page { border-inline: 0; padding-inline: 4px; }
   .grid.wide { grid-template-columns: repeat(var(--backs), 44px); overflow-x: auto; padding: 4px; }
+  .grid.more { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 64px), rgba(0, 0, 0, 0.12)); mask-image: linear-gradient(90deg, #000 calc(100% - 64px), rgba(0, 0, 0, 0.12)); }
   .page:first-child > :not(.grid) { padding-inline: 16px; }
   .page.card { border-top: 0; padding-inline: 20px; }
   .page:first-child { border-bottom-width: 3px; }
