@@ -7,6 +7,9 @@
   const count = book.querySelector(".count");
   const met = new Set();
   const cells = [];
+  grid.style.setProperty("--backs", backs.length);
+  // 한 줄이 여덟 칸을 넘으면 휴대폰에서 손가락보다 작아진다. 칸을 줄이지 않고 옆으로 밀어 보게 한다.
+  if (backs.length > 8) grid.classList.add("wide");
 
   function picture(id) {
     const image = new Image(480, 490);
