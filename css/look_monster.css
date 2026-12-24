@@ -1,0 +1,17 @@
+/* 반반 괴물 쟁탈전의 띠와 종이. 위의 띠는 괴물을 붙이는 청테이프이고, 안내 쪽은 도감의 한 쪽이다. */
+:root { --ground: #5a2140; --sheet: #f1e4c4; --frame: 6px solid var(--ink); --cell: #fcf4dd; --rule: #cbb47c; --notice: #ffcb2e; }
+.bar {
+  top: 14px; left: -12px; right: -12px; min-height: 58px; padding: 6px max(32px, 3vw);
+  color: var(--ink); border-block: 4px solid var(--ink); rotate: -0.7deg;
+  background:
+    linear-gradient(#edf0f7, #edf0f7) 0 6px / 100% 4px no-repeat,
+    linear-gradient(97deg, #0000 48%, #7d859c66 48.2% 49%, #0000 49.2%) 0 0 / 380px 100%,
+    linear-gradient(#c3c8d6 58%, #a4abc0 58%);
+  animation: unroll 0.42s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+.front .bar { justify-content: flex-end; }
+@keyframes unroll { from { clip-path: inset(-10px 100% -10px 0); } to { clip-path: inset(-10px 0 -10px 0); } }
+.guide main { margin-top: 118px; }
+.foot { color: #f7efdc; }
+.front .foot { background: var(--ink); }
+@media (max-width: 480px) { .guide main { margin-top: 148px; } }

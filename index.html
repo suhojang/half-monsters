@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반반 괴물 쟁탈전</title>
+<meta name="description" content="냉장고 앞쪽에 오리 뒤쪽을 붙인다. 말도 안 되는 괴물 셋을 먼저 완성하면 이기는 90초 게임입니다.">
+<meta name="theme-color" content="#ee8a3a">
+<link rel="icon" href="img/monster/icon.webp">
+<link rel="preload" href="fonts/do_hyeon.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/monster.css">
+<link rel="stylesheet" href="css/look_monster.css">
+<script src="js/game_words.js" defer></script>
+<script src="js/clip.js" defer></script>
+<script src="js/codex.js" defer></script>
+</head>
+<body class="front">
+<header class="bar">
+  <nav aria-label="안내">
+    <a href="install/">설치하는 법</a>
+    <a href="parents/">보호자 안내</a>
+  </nav>
+</header>
+
+<main>
+  <section class="opening">
+    <h1><span>반반 괴물</span> <span>쟁탈전</span></h1>
+    <figure class="clip">
+      <video src="video/half-monsters.mp4" poster="img/monster/clip_poster.webp" width="1600" height="720" controls muted loop playsinline preload="none" aria-label="반쪽을 주워 붙여 괴물을 만들고, 그 괴물이 도둑을 막고, 셋을 먼저 완성해 이기는 게임 화면"></video>
+      <figcaption>
+        <p>검사 로봇이 게임하는 화면을 그대로 녹화했습니다.</p>
+        <div class="clip-buttons" hidden><button class="clip-play" type="button">멈추기</button><button class="clip-sound" type="button">소리 켜기</button></div>
+      </figcaption>
+    </figure>
+    <p class="narration">이곳은 벌판이다. 냉장고의 앞쪽과 오리의 뒤쪽은 아직 서로를 모른다.</p>
+  </section>
+
+  <section class="match" aria-labelledby="match">
+    <h2 id="match">한 판은 90초</h2>
+    <p>괴물 셋을 먼저 완성하면 그 자리에서 이긴다. 아무도 못 하면 많이 완성한 사람이 이긴다.</p>
+    <ol>
+      <li><b>처음</b><img src="img/monster/shot_nest.webp" width="960" height="432" alt="" loading="lazy">둥지에서 반쪽이 튀어나온다. 닿으면 저절로 안는다.</li>
+      <li><b>한창</b><img src="img/monster/shot_raid.webp" width="960" height="432" alt="" loading="lazy">집에 앞쪽과 뒤쪽이 모이면 저절로 붙는다. 그 전에는 누구나 들고 나갈 수 있다.</li>
+      <li><b>막판</b><img src="img/monster/shot_rush.webp" width="960" height="432" alt="" loading="lazy">누군가 둘째 괴물을 완성하거나 20초가 남으면, 반쪽이 두 배로 쏟아진다. 앞선 사람 머리 위에는 왕관이 뜬다.</li>
+    </ol>
+  </section>
+
+  <section class="codex" aria-labelledby="codex">
+    <div class="page">
+      <h2 id="codex">괴물 도감 <span class="count" role="status">1 / 64</span></h2>
+      <p>칸을 눌러 붙여 보세요.</p>
+      <div class="grid" role="group" aria-label="괴물 64가지"></div>
+    </div>
+    <div class="page card" aria-live="polite">
+      <div class="frame"><div class="beast">
+        <img class="half back" src="img/monster/duck.webp" width="480" height="490" alt="">
+        <img class="half front" src="img/monster/fridge.webp" width="480" height="490" alt="">
+        <img class="joint" src="img/monster/joint.webp" width="180" height="330" alt="">
+      </div></div>
+      <h3>냉장오리</h3>
+      <p class="line">문을 열어 두면 화를 낸다.</p>
+      <dl>
+        <dt>앞쪽이 하는 짓</dt><dd class="act">지나간 바닥이 얼어 미끄럽다</dd>
+        <dt>뒤쪽이 걷는 법</dt><dd class="walk">뒤뚱거리며 돈다</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="controls" aria-labelledby="controls">
+    <h2 id="controls">이동과 버튼 하나</h2>
+    <ul>
+      <li><img src="img/monster/btn_ram.webp" width="160" height="160" alt=""><h3>빈손이면 들이받기</h3><p>상대가 안은 반쪽이 날아간다.</p></li>
+      <li><img src="img/monster/btn_throw.webp" width="160" height="160" alt=""><h3>안고 있으면 던지기</h3><p>누구나 받을 수 있다. 내 집으로 던져 넣어도 된다.</p></li>
+    </ul>
+    <p>휴대폰과 태블릿은 왼쪽을 밀어 걷고 오른쪽 버튼을 누른다. 컴퓨터는 <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 또는 방향키로 걷고 <kbd>스페이스</kbd>를 누른다.</p>
+    <p>혼자 하는 게임이다. 나머지 세 명은 컴퓨터가 맡는다.</p>
+  </section>
+
+  <section class="get" id="get" aria-labelledby="get-title">
+    <h2 id="get-title">벌판에 나가려면</h2>
+    <p>안드로이드 앱은 준비 중입니다. 다 만들면 여기에서 내려받을 수 있습니다.</p>
+    <p class="buttons">
+    </p>
+    <p class="help"><a href="install/">설치하는 법</a>을 먼저 읽어 주세요. 어린 사람은 보호자와 함께 설치하세요.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav class="others" aria-label="다른 게임">
+    <a href="https://suhojang.github.io/midnight-rules/"><img src="img/others/midnight-rules.webp" width="96" height="96" alt="" loading="lazy"><b>자정의 교칙</b> <span>하나 되찾을 때마다 교칙이 하나씩 늘어나는 밤의 학교</span></a>
+    <a href="https://suhojang.github.io/worst-park/"><img src="img/others/worst-park.webp" width="96" height="96" alt="" loading="lazy"><b>최악의 놀이공원</b> <span>함정을 숨긴 놀이기구에 친구 태우기</span></a>
+  </nav>
+  <nav class="links" aria-label="이 홈페이지">
+    <a href="install/">설치하는 법</a>
+    <a href="parents/">보호자 안내</a>
+    <a href="privacy/">개인정보 처리방침</a>
+  </nav>
+</footer>
+</body>
+</html>
